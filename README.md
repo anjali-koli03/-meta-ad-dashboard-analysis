@@ -11,6 +11,10 @@ This project explores ad performance data to help marketing teams understand:
 - Weekly and hourly purchase trends
 - Budget efficiency and campaign-level spend
 
+## 🖼️ Dashboard Preview
+
+![Meta Ad Performance Dashboard](assets/dashboard-screenshot.png)
+
 ## 📁 Contents
 
 | File | Description |
